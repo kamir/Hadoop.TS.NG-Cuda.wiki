@@ -1,8 +1,10 @@
+`
 $ glxinfo | egrep -i 'device|memory'
     Device: NVC1 (0xf00)
     Video memory: 2031MB
     Unified memory: no
-
+`
+`
 $ sudo lshw -C display
   *-display                 
        description: VGA compatible controller
@@ -17,3 +19,4 @@ $ sudo lshw -C display
        configuration: driver=nouveau latency=0
        resources: irq:30 memory:fd000000-fdffffff memory:c0000000-cfffffff memory:d0000000-d1ffffff
        ioport:e000(size=128) memory:fe000000-fe07ffff
+`
